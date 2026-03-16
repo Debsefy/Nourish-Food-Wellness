@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NOURISH — Food & Wellness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- ══════════════════════════════════════
+     HEADER
+══════════════════════════════════════ -->
+<header id="main-header">
+  <a href="#" class="logo">Nouri<span>s</span>h</a>
+  <nav>
+    <a href="#articles">Recipes</a>
+    <a href="#wellness">Wellness</a>
+    <a href="#categories">Topics</a>
+    <a href="#about">About</a>
+    <a href="#newsletter" class="nav-sub">Subscribe</a>
+  </nav>
+</header>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-dateline">
+    <span>Food &amp; Wellness</span>
+    <div class="dot"></div>
+    <span>Spring Edition 2026</span>
+    <div class="dot"></div>
+    <span>Issue No. 23</span>
+    <div class="dot"></div>
+    <span>Eat Well · Live Fully</span>
+  </div>
+
+  <div class="hero-main">
+
+    <!-- LEFT SIDEBAR -->
+    <div class="hero-left">
+      <div class="issue-label">From the editors, this week</div>
+      <div class="side-articles">
+
+        <div class="side-article">
+          <img class="sa-img"
+               src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=140&q=80"
+               alt="Morning wellness ritual">
+          <div>
+            <div class="sa-tag">Wellness</div>
+            <div class="sa-title">The Morning Ritual That Actually Moved the Needle on My Anxiety</div>
+            <div class="sa-meta">Lena Marsh · 6 min</div>
+          </div>
+        </div>
+
+        <div class="side-article">
+          <img class="sa-img"
+               src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=140&q=80"
+               alt="Olive oil bottle">
+          <div>
+            <div class="sa-tag">Nutrition</div>
+            <div class="sa-title">Why Your Olive Oil Might Be Lying to You</div>
+            <div class="sa-meta">Tom Vasquez · 8 min</div>
+          </div>
+        </div>
+
+        <div class="side-article">
+          <img class="sa-img"
+               src="https://images.unsplash.com/photo-1547592180-85f173990554?w=140&q=80"
+               alt="Tomato soup">
+          <div>
+            <div class="sa-tag">Recipe</div>
+            <div class="sa-title">Slow-Roasted Tomato Soup Worth Every Minute</div>
+            <div class="sa-meta">Claire Holt · 5 min</div>
+          </div>
+        </div>
+
+        <div class="side-article">
+          <img class="sa-img"
+               src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=140&q=80"
+               alt="Breakfast bowl">
+          <div>
+            <div class="sa-tag">Lifestyle</div>
+            <div class="sa-title">The Case for Eating the Same Breakfast Every Day</div>
+            <div class="sa-meta">Pia Nakamura · 4 min</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="hero-social">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">RSS</a>
+      </div>
+    </div>
+
+    <!-- CENTER FEATURE -->
+    <div class="hero-center">
+      <div class="hero-img-block">
+        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=1400&q=85"
+             alt="Fermented foods cover story">
+        <div class="hero-img-overlay"></div>
+      </div>
+      <div class="hero-text-block">
+        <div class="hero-kicker">
+          <div class="hero-kicker-line"></div>
+          <span class="hero-kicker-text">Cover Story</span>
+        </div>
+        <h1 class="hero-title">The <em>Fermentation</em> Revolution Quietly Transforming Our Plates</h1>
+        <p class="hero-dek">A generation of chefs and home cooks are rediscovering ancient preservation techniques — rewriting what we understand about flavor, gut health, and the nature of cooking itself.</p>
+        <div class="hero-byline">
+          <div class="byline-avatar">MO</div>
+          <div>
+            <div class="byline-name">Maya Okonkwo</div>
+            <div class="byline-date">March 12, 2025 · 14 min read</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <div class="hero-right">
+      <div class="trending-label">Trending Now</div>
+      <div class="trending-list">
+
+        <div class="trending-item">
+          <img class="t-img"
+               src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=120&q=80"
+               alt="Seeds and grains">
+          <span class="t-title">Seed Cycling: Science-Backed Hormone Balancing or Wellness Myth?</span>
+        </div>
+
+        <div class="trending-item">
+          <img class="t-img"
+               src="https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=120&q=80"
+               alt="Mediterranean pantry">
+          <span class="t-title">The 10-Ingredient Mediterranean Pantry That Changed My Cooking</span>
+        </div>
+
+        <div class="trending-item">
+          <img class="t-img"
+               src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=120&q=80"
+               alt="Nutrition food">
+          <span class="t-title">Why Nutritionists Recommend Eating More Organ Meats in 2025</span>
+        </div>
+
+        <div class="trending-item">
+          <img class="t-img"
+               src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=120&q=80"
+               alt="Healthy vegetable bowl">
+          <span class="t-title">Adaptogens Unpacked: What Actually Works vs. What's Marketing</span>
+        </div>
+
+      </div>
+
+      <div class="recipe-of-day">
+        <img class="rod-img"
+             src="https://images.unsplash.com/photo-1618160702438-9b02ab6515c9?w=600&q=80"
+             alt="Miso glazed aubergine">
+        <div class="rod-label">✦ Recipe of the Day</div>
+        <div class="rod-title">Miso-Glazed Aubergine with Sesame Gremolata</div>
+        <div class="rod-desc">40 min · 2 servings · Vegan · High Umami</div>
+        <button class="recipe-btn">View Recipe →</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     LATEST ARTICLES
+══════════════════════════════════════ -->
+<section id="articles">
+  <div class="sec-div reveal">
+    <h2 class="sec-div-title">Latest Stories</h2>
+    <div class="sec-div-line"></div>
+    <a href="#" class="sec-div-link">View All →</a>
+  </div>
+
+  <div class="articles-grid reveal">
+
+    <!-- Large card: col 5 -->
+    <article class="ac c5">
+      <div class="ac-thumb">
+        <img class="ac-img r43"
+             src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80"
+             alt="Za'atar lamb chops">
+      </div>
+      <div class="ac-body">
+        <div class="ac-cat cat-r">Recipe</div>
+        <h3 class="ac-title lg">Za'atar-Crusted Lamb Chops with Pomegranate Labneh and Herb Salad</h3>
+        <p class="ac-exc">A feast worthy of company, ready in under an hour. The labneh can be made two days ahead — and probably should be.</p>
+        <div class="ac-meta">
+          <div class="ac-author">
+            <div class="av-color" style="background:var(--terracotta)">CJ</div>
+            <span>Claire Jordan</span>
+          </div>
+          <span>⏱ 12 min</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Medium card: col 4 -->
+    <article class="ac c4">
+      <div class="ac-thumb">
+        <img class="ac-img r43"
+             src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700&q=80"
+             alt="Anti-inflammatory grain bowl">
+      </div>
+      <div class="ac-body">
+        <div class="ac-cat cat-n">Nutrition</div>
+        <h3 class="ac-title md">The Complete Guide to Building an Anti-Inflammatory Grain Bowl</h3>
+        <p class="ac-exc">Not all bowls are equal. Here's the formula behind the ones that actually reduce inflammation.</p>
+        <div class="ac-meta">
+          <div class="ac-author">
+            <div class="av-color" style="background:var(--gold)">NP</div>
+            <span>Nina Park</span>
+          </div>
+          <span>⏱ 9 min</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Small card: col 3 -->
+    <article class="ac c3">
+      <div class="ac-thumb">
+        <img class="ac-img r43"
+             src="https://images.unsplash.com/photo-1582560475093-ba66accbc424?w=600&q=80"
+             alt="Citrus vitamin C">
+      </div>
+      <div class="ac-body">
+        <div class="ac-cat cat-w">Wellness</div>
+        <h3 class="ac-title sm">Vitamin C Is More Complex Than You've Been Told</h3>
+        <div class="ac-meta">
+          <div class="ac-author">
+            <div class="av-color" style="background:var(--sage)">AW</div>
+            <span>Ami Webb</span>
+          </div>
+          <span>⏱ 5 min</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Horizontal card: col 7 -->
+    <article class="ac c7 horiz">
+      <div class="ac-thumb">
+        <img class="ac-img"
+             src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=900&q=80"
+             alt="Japanese food culture">
+      </div>
+      <div class="ac-body">
+        <div>
+          <div class="ac-cat cat-l">Lifestyle</div>
+          <h3 class="ac-title lg">Japan's "Hara Hachi Bu" — and What the West Gets Wrong About Eating Until Full</h3>
+          <p class="ac-exc">Okinawan centenarians have practiced eating to 80% capacity for generations. Behavioral science is finally catching up to what they've always known.</p>
+        </div>
+        <div class="ac-meta">
+          <div class="ac-author">
+            <div class="av-color" style="background:#9a6abf">KS</div>
+            <span>Keiko Shimizu</span>
+          </div>
+          <span>⏱ 11 min</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card: col 5 -->
+    <article class="ac c5">
+      <div class="ac-thumb">
+        <img class="ac-img r43"
+             src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800&q=80"
+             alt="Dragon fruit smoothie">
+      </div>
+      <div class="ac-body">
+        <div class="ac-cat cat-r">Recipe</div>
+        <h3 class="ac-title md">The Dragon Fruit Smoothie That Became My Post-Workout Ritual</h3>
+        <p class="ac-exc">High in antioxidants, gloriously pink, and actually filling. A recipe I've made three times a week for six months.</p>
+        <div class="ac-meta">
+          <div class="ac-author">
+            <div class="av-color" style="background:var(--terracotta)">RG</div>
+            <span>Rosa García</span>
+          </div>
+          <span>⏱ 3 min</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card: col 6 -->
+    <article class="ac c6">
+      <div class="ac-thumb">
+        <img class="ac-img r169"
+             src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=900&q=80"
+             alt="Ancient grains harvest">
+      </div>
+      <div class="ac-body">
+        <div class="ac-cat cat-n">Nutrition</div>
+        <h3 class="ac-title md">Ancient Grains Are Having a Renaissance — But Are They Actually More Nutritious?</h3>
+        <p class="ac-exc">Einkorn, kamut, farro, teff: we dug into the actual research so you don't have to. The answer is more nuanced than the marketing suggests.</p>
+        <div class="ac-meta">
+          <div class="ac-author">
+            <div class="av-color" style="background:var(--gold)">DP</div>
+            <span>Dr. David Park</span>
+          </div>
+          <span>⏱ 10 min</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card: col 6 -->
+    <article class="ac c6">
+      <div class="ac-thumb">
+        <img class="ac-img r169"
+             src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=900&q=80"
+             alt="Peaceful sleep wellness">
+      </div>
+      <div class="ac-body">
+        <div class="ac-cat cat-w">Wellness</div>
+        <h3 class="ac-title md">Sleep and Nutrition: The Under-Discussed Connection That Affects Everything</h3>
+        <p class="ac-exc">What you eat changes how you sleep. What you sleep changes how you eat. Breaking out of this cycle starts with understanding it.</p>
+        <div class="ac-meta">
+          <div class="ac-author">
+            <div class="av-color" style="background:var(--sage)">SB</div>
+            <span>Sofia Brandt</span>
+          </div>
+          <span>⏱ 8 min</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     BROWSE BY TOPIC
+══════════════════════════════════════ -->
+<section id="categories">
+  <div style="padding: 2.5rem 5vw 1.5rem">
+    <div class="sec-div reveal">
+      <h2 class="sec-div-title">Browse by Topic</h2>
+      <div class="sec-div-line"></div>
+    </div>
+  </div>
+  <div class="cat-track reveal">
+
+    <div class="cat-pill">
+      <img class="cp-img" src="https://images.unsplash.com/photo-1543353071-087092ec393a?w=400&q=80" alt="Recipes">
+      <div class="cp-body"><div class="cp-icon">🥗</div><div class="cp-name">Recipes</div><div class="cp-count">142 Articles</div></div>
+    </div>
+
+    <div class="cat-pill">
+      <img class="cp-img" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400&q=80" alt="Wellness meditation">
+      <div class="cp-body"><div class="cp-icon">🧘</div><div class="cp-name">Wellness</div><div class="cp-count">89 Articles</div></div>
+    </div>
+
+    <div class="cat-pill">
+      <img class="cp-img" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80" alt="Nutrition colorful bowl">
+      <div class="cp-body"><div class="cp-icon">🌿</div><div class="cp-name">Nutrition</div><div class="cp-count">76 Articles</div></div>
+    </div>
+
+    <div class="cat-pill">
+      <img class="cp-img" src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=400&q=80" alt="Fermentation jars">
+      <div class="cp-body"><div class="cp-icon">🫙</div><div class="cp-name">Fermentation</div><div class="cp-count">34 Articles</div></div>
+    </div>
+
+    <div class="cat-pill">
+      <img class="cp-img" src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400&q=80" alt="Plant based food">
+      <div class="cp-body"><div class="cp-icon">🌱</div><div class="cp-name">Plant-Based</div><div class="cp-count">58 Articles</div></div>
+    </div>
+
+    <div class="cat-pill">
+      <img class="cp-img" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80" alt="Fitness gym">
+      <div class="cp-body"><div class="cp-icon">🏋️</div><div class="cp-name">Fitness</div><div class="cp-count">45 Articles</div></div>
+    </div>
+
+    <div class="cat-pill">
+      <img class="cp-img" src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400&q=80" alt="Mindful eating">
+      <div class="cp-body"><div class="cp-icon">🧠</div><div class="cp-name">Mindful Eating</div><div class="cp-count">29 Articles</div></div>
+    </div>
+
+    <div class="cat-pill">
+      <img class="cp-img" src="https://images.unsplash.com/photo-1495774539583-885e02cca8c2?w=400&q=80" alt="Herbal drinks">
+      <div class="cp-body"><div class="cp-icon">☕</div><div class="cp-name">Drinks</div><div class="cp-count">37 Articles</div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     WELLNESS SPOTLIGHT
+══════════════════════════════════════ -->
+<section id="wellness">
+
+  <div class="wellness-main reveal">
+    <div class="w-visual">
+      <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1100&q=85"
+           alt="Forest bathing among trees">
+      <div class="w-badge">✦ Editor's Pick</div>
+    </div>
+    <h2 class="w-headline">How <em>Forest Bathing</em> Became the Prescription Medicine Wasn't Giving Us</h2>
+    <p class="w-body">Shinrin-yoku — the Japanese practice of immersive time in forests — is now being prescribed by doctors in over a dozen countries. The research behind it is more rigorous than you'd expect, and the results are quietly astonishing. We went into the woods to find out why.</p>
+    <a href="#" class="read-more">Read the Full Story →</a>
+  </div>
+
+  <div class="wellness-sidebar reveal">
+    <div class="sidebar-label">More in Wellness</div>
+
+    <div class="wl-item">
+      <img class="wl-img" src="https://images.unsplash.com/photo-1455849318743-b2233052fcff?w=150&q=80" alt="Cold water therapy">
+      <div>
+        <div class="wl-title">Cold Water Therapy: Separating the Hype from the Evidence</div>
+        <div class="wl-meta">Dr. Noa Klein · Mar 10</div>
+      </div>
+    </div>
+
+    <div class="wl-item">
+      <img class="wl-img" src="https://images.unsplash.com/photo-1579722820308-d74e571900a9?w=150&q=80" alt="Gut brain connection">
+      <div>
+        <div class="wl-title">The Gut-Brain Axis: What Your Second Brain Is Telling You</div>
+        <div class="wl-meta">Priya Rao · Mar 8</div>
+      </div>
+    </div>
+
+    <div class="wl-item">
+      <img class="wl-img" src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=150&q=80" alt="Rest and relaxation">
+      <div>
+        <div class="wl-title">The Science of Rest: Why Doing Nothing Is a Skill Worth Mastering</div>
+        <div class="wl-meta">Lee Morgan · Mar 5</div>
+      </div>
+    </div>
+
+    <div class="wl-item">
+      <img class="wl-img" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=150&q=80" alt="Somatic healing">
+      <div>
+        <div class="wl-title">Somatic Healing: The Body Keeps the Score — and So Does What You Eat</div>
+        <div class="wl-meta">Anya Collins · Mar 2</div>
+      </div>
+    </div>
+
+    <div class="wl-item">
+      <img class="wl-img" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=150&q=80" alt="Breathwork meditation">
+      <div>
+        <div class="wl-title">Breathwork Protocols That Actually Reduce Cortisol</div>
+        <div class="wl-meta">Sam Torres · Feb 28</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     RECIPE STRIP
+══════════════════════════════════════ -->
+<section id="recipes">
+  <div class="rec-header reveal">
+    <h2 class="rec-title">This Week's <em>Recipes</em></h2>
+    <a href="#" class="rec-all">Browse All →</a>
+  </div>
+  <div class="rec-row reveal">
+
+    <div class="rec-card">
+      <img class="rec-img"
+           src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?w=600&q=80"
+           alt="Moroccan tagine">
+      <div class="rec-body">
+        <div class="rec-cat">Dinner · 45 min</div>
+        <div class="rec-card-title">Saffron Cauliflower Tagine with Preserved Lemon</div>
+        <div class="rec-desc">A plant-based Moroccan-inspired braise that's deeply savory and warming. Perfect over couscous.</div>
+        <div class="rec-stats"><span>🌿 Vegan</span><span>⚡ Easy</span><span>👥 4 servings</span></div>
+      </div>
+    </div>
+
+    <div class="rec-card">
+      <img class="rec-img"
+           src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600&q=80"
+           alt="Fermented jalapeños in jar">
+      <div class="rec-body">
+        <div class="rec-cat">Ferment · 3 days</div>
+        <div class="rec-card-title">Lacto-Fermented Jalapeños with Wild Garlic</div>
+        <div class="rec-desc">Three days of patience yields a probiotic-rich condiment that outshines any store-bought hot sauce.</div>
+        <div class="rec-stats"><span>🌶️ Spicy</span><span>🦠 Probiotic</span><span>🧄 GF</span></div>
+      </div>
+    </div>
+
+    <div class="rec-card">
+      <img class="rec-img"
+           src="https://images.unsplash.com/photo-1495214783159-3503fd1b572d?w=600&q=80"
+           alt="Bircher muesli breakfast">
+      <div class="rec-body">
+        <div class="rec-cat">Breakfast · 15 min</div>
+        <div class="rec-card-title">Cardamom Bircher Muesli with Stewed Stone Fruit</div>
+        <div class="rec-desc">Overnight oats, elevated. The cardamom does something magical and the stone fruit compote is worth making in bulk.</div>
+        <div class="rec-stats"><span>🌾 Vegetarian</span><span>⏰ Make-ahead</span></div>
+      </div>
+    </div>
+
+    <div class="rec-card">
+      <img class="rec-img"
+           src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=80"
+           alt="Golden turmeric milk">
+      <div class="rec-body">
+        <div class="rec-cat">Drinks · 10 min</div>
+        <div class="rec-card-title">Adaptogenic Golden Milk with Ashwagandha and Honey</div>
+        <div class="rec-desc">A warming evening drink that's anti-inflammatory, delicious, and genuinely calming.</div>
+        <div class="rec-stats"><span>🌙 Evening</span><span>🌿 Herbal</span><span>🍯 Sweet</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     PULL QUOTE
+══════════════════════════════════════ -->
+<div class="pull-wrap reveal">
+  <p class="pull-quote">"The food you eat can be either the safest and most powerful form of medicine, or the slowest form of poison."</p>
+  <div class="pull-attr">— Ann Wigmore</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     ABOUT
+══════════════════════════════════════ -->
+<section id="about">
+
+  <div class="about-left reveal">
+    <div class="about-label">Our Mission</div>
+    <h2 class="about-headline">We Believe Food Is<br><em>Philosophy</em></h2>
+    <p class="about-body">NOURISH is an independent food and wellness publication founded on the belief that eating well is inseparable from living well. We publish rigorously researched articles, honest recipe development, and candid wellness reporting for people who want depth, not clickbait.</p>
+    <p class="about-body">No sponsored posts. No affiliate links. Just good writing from people who care deeply about what ends up on your plate — and why.</p>
+    <a href="#newsletter" class="about-cta">Join Our Community</a>
+
+    <div class="about-team">
+      <div class="tm">
+        <img class="tm-img" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=120&q=80" alt="Maya Okonkwo">
+        <div class="tm-name">Maya Okonkwo</div>
+        <div class="tm-role">Editor in Chief</div>
+      </div>
+      <div class="tm">
+        <img class="tm-img" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&q=80" alt="Claire Jordan">
+        <div class="tm-name">Claire Jordan</div>
+        <div class="tm-role">Recipe Director</div>
+      </div>
+      <div class="tm">
+        <img class="tm-img" src="https://images.unsplash.com/photo-1547212371-eb5e6a4b590c?w=120&q=80" alt="Nina Park">
+        <div class="tm-name">Nina Park</div>
+        <div class="tm-role">Nutrition Editor</div>
+      </div>
+      <div class="tm">
+        <img class="tm-img" src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=120&q=80" alt="Ami Webb">
+        <div class="tm-name">Ami Webb</div>
+        <div class="tm-role">Wellness Writer</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-right">
+    <div class="values">
+      <div class="val">
+        <div class="val-num">01</div>
+        <div>
+          <div class="val-title">Whole Foods First</div>
+          <div class="val-desc">We believe minimally processed, whole foods are the foundation of lasting health. Our recipes reflect this without being preachy about it.</div>
+        </div>
+      </div>
+      <div class="val">
+        <div class="val-num">02</div>
+        <div>
+          <div class="val-title">Evidence Over Trend</div>
+          <div class="val-desc">Every health claim we publish is reviewed for scientific basis. We follow the research, even when it contradicts fashionable wellness narratives.</div>
+        </div>
+      </div>
+      <div class="val">
+        <div class="val-num">03</div>
+        <div>
+          <div class="val-title">Pleasure Is Non-Negotiable</div>
+          <div class="val-desc">Food that doesn't taste good won't change anyone's habits. Our test: would we make this again on a weeknight, just because we wanted to?</div>
+        </div>
+      </div>
+      <div class="val">
+        <div class="val-num">04</div>
+        <div>
+          <div class="val-title">Independent, Always</div>
+          <div class="val-desc">NOURISH is reader-supported. We take no advertising, accept no sponsored content, and answer only to our community.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ══════════════════════════════════════
+     NEWSLETTER
+══════════════════════════════════════ -->
+<section id="newsletter">
+  <div class="nl-inner">
+    <div class="nl-eyebrow">Free Weekly Newsletter</div>
+    <h2 class="nl-headline">Feed Your<br><em>Curiosity</em></h2>
+    <p class="nl-sub">Every Thursday morning: one deep-read, three recipes, and two wellness insights worth your time. Trusted by 65,000 readers who take their health seriously.</p>
+    <div class="nl-form" id="nl-form">
+      <input type="email" class="nl-input" placeholder="your@email.com" id="nl-email">
+      <button class="nl-btn" onclick="handleNL()">Subscribe</button>
+    </div>
+    <div class="nl-success" id="nl-success">✦ &nbsp; Welcome to the table. Check your inbox to confirm.</div>
+    <p class="nl-note">65,000+ readers · No spam · Unsubscribe anytime</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a href="#" class="footer-logo">Nouri<span>s</span>h</a>
+      <p class="footer-tag">An independent publication dedicated to the art and science of eating well and living fully.</p>
+      <div class="footer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">YouTube</a>
+        <a href="#">RSS</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-head">Explore</div>
+      <ul class="footer-links">
+        <li><a href="#">All Recipes</a></li>
+        <li><a href="#">Wellness</a></li>
+        <li><a href="#">Nutrition</a></li>
+        <li><a href="#">Fermentation</a></li>
+        <li><a href="#">Plant-Based</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Company</div>
+      <ul class="footer-links">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Team</a></li>
+        <li><a href="#">Write for Us</a></li>
+        <li><a href="#">Newsletter</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Legal</div>
+      <ul class="footer-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Cookie Policy</a></li>
+        <li><a href="#">Accessibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 NOURISH — All rights reserved. Made with love for food.</span>
+    <span>Independent · Ad-Free · Reader-Supported</span>
+  </div>
+</footer>
+
+<script src="my.js"></script>
+
+</body>
+</html>
